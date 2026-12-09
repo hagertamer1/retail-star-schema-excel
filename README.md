@@ -2,12 +2,12 @@
 
 An Excel data modeling project: a star schema built from retail transactions, cleaned with Power Query, and analyzed through Pivot Tables and an interactive dashboard.
 
-![Dashboard](images/dashboard3.png)
+![Dashboard](dashboard3.png)
 
 ## Data Model
 One fact table (`Fact_Sales`, 20,000 invoices) connected to 7 dimensions: Customers, Products, Employees, Branches, Payment, Promotion, Calendar.
 
-![Data Model](images/data_model.png)
+![Data Model](data_model.png)
 
 ## What I Did
 - **Normalization:** split the region data out of the customers table into a separate `dregion` table (City & Governorate).
